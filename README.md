@@ -33,3 +33,4 @@ aquiguard-remediation/
 git clone [https://github.com/your-username/aquiguard-remediation.git](https://github.com/---------------------------/aquiguard-remediation.git)
 cd aquiguard-remediation
 pip install -r requirements.txt
+python scripts/run_monte_carlo.py --episodes 500
