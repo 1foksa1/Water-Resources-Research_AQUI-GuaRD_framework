@@ -1,0 +1,21 @@
+simulation:
+  grid_size: 100
+  dx: 10.0 # meters per grid block
+  dt: 1.0  # simulated days per step
+  horizon_days: 250
+
+geology:
+  log_k_mean: -2.3
+  log_k_variance: 1.5
+  correlation_length_x: 50.0
+  porosity: 0.30
+
+contaminant:
+  initial_mass_kg: 5000.0
+  source_position: [30, 70]
+  decay_rate: 0.0001
+
+safety:
+  max_drawdown_limit_m: 3.2
+  barrier_margin: 0.1
+  penalty_weight: 10.0
