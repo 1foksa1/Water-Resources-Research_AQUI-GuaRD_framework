@@ -30,7 +30,7 @@ aquiguard-remediation/
 
 ## Installation
 ```bash
-git clone [https://github.com/your-username/aquiguard-remediation.git](https://github.com/---------------------------/aquiguard-remediation.git)
+git clone [https://github.com/1foksa1/Water-Resources-Research_AQUI-GuaRD_framework.git](https://github.com/1foksa1/Water-Resources-Research_AQUI-GuaRD_framework.git)
 cd aquiguard-remediation
 pip install -r requirements.txt
 python scripts/run_monte_carlo.py --episodes 500
