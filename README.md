@@ -1,8 +1,8 @@
-# AQUI-GuaRD: Safe Reinforcement Learning and Transport-Diffusion Bounds for Subsurface Contaminant Plume Remediation
+# AQUI-GuaRD: Safe Reinforcement Learning and Plume Remediation in Heterogeneous Hydrological Systems
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%252B-blue.svg)](https://www.python.org/)
 
-Official implementation of the paper: **"AQUI-GuaRD: Safe Reinforcement Learning and Transport-Diffusion Bounds for Subsurface Contaminant Plume Remediation in Heterogeneous Hydrological Systems"**.
+Official implementation of the paper: **"AQUI-GuaRD: Safe Reinforcement Learning and Plume Remediation in Heterogeneous Hydrological Systemss"**.
 
 ## Repository Structure
 - `src/`: Core simulation environment, advection-dispersion transport solvers, Control Barrier Certificate (CBC) safety filters, and CMDP policy optimizers.
