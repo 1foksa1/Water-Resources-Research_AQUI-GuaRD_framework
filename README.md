@@ -28,6 +28,9 @@ aquiguard-remediation/
 └── scripts/
     └── run_monte_carlo.py # 500-run Monte Carlo execution script
 
+**Note**: Depending on when you execute the code, you may need to update the dependencies.
+
+
 ## Installation
 ```bash
 git clone [https://github.com/1foksa1/Water-Resources-Research_AQUI-GuaRD_framework.git](https://github.com/1foksa1/Water-Resources-Research_AQUI-GuaRD_framework.git)
